@@ -1,4 +1,5 @@
 HR Analytics – Employee Attrition (EDA)
+
 📌 Project Overview
 
 This project explores employee attrition using the HR Analytics dataset. The goal is to uncover patterns, relationships, and key factors that contribute to employee turnover. Through data cleaning, visualization, and exploratory analysis, valuable insights are derived to help organizations improve employee retention strategies.
