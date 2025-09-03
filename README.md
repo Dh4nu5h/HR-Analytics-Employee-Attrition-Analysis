@@ -1,3 +1,16 @@
+⚠️ Notice
+
+The Jupyter Notebook (`.ipynb`) in this repository is currently not working as expected.  
+I’m actively working on fixing it, and an updated version will be available soon.  
+Thanks for your patience! 🚀
+
+
+
+
+
+
+
+
 HR Analytics – Employee Attrition (EDA)
 
 📌 Project Overview
